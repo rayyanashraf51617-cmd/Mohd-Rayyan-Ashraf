@@ -2,9 +2,9 @@
 
 **AI-assisted web app builder | Polytechnic IT student**
 
-I am an Information Technology diploma student who enjoys turning practical ideas into live web experiences. I use AI assistants and no-code/low-code platforms to plan, build, refine, and deploy websites and small applications.
+I am an Information Technology diploma student who enjoys turning practical ideas into live web experiences. I use AI assistants to help write code, guide command-line steps, refine projects, and deploy websites and small applications.
 
-I am actively learning programming fundamentals, web development, and Git/GitHub. I aim to document my actual contribution to each project clearly and honestly.
+My role in these projects has included explaining the idea, working through AI-generated instructions, running commands, checking results, and publishing the finished app. I am actively learning programming fundamentals, web development, and Git/GitHub.
 
 ## Selected work
 
@@ -12,35 +12,48 @@ I am actively learning programming fundamentals, web development, and Git/GitHub
 A student-focused learning hub with mini e-books, a web development and AI roadmap, 17 study modules with quizzes, a communication skills practice area, and productivity features.
 
 - **Live app:** https://rayyanontech.embarko.app
-- **My role:** Project concept, content organization, AI-assisted building, and deployment.
+- **AI assistant used:** Google Gemini
+- **My contribution:** Gemini generated the code and guided me step by step through running commands in the CLI and deploying the project. I worked through those steps and brought my project idea to a live app.
+- **Deployment:** Embarko
 - **Status:** Live
 
 ### 2. Hanjala Aromist — project built for a friend
 A fragrance/attar catalogue website with product cards, displayed prices, and WhatsApp-based ordering. The site explains that availability and final delivery details are confirmed through WhatsApp.
 
 - **Live app:** https://hanjala-aromist.embarko.app
-- **My role:** Built/deployed for a friend using an AI-assisted workflow. This is client/friend work, not my own fragrance business.
-- **Status:** Live
+- **AI assistant used:** ChatGPT
+- **My contribution:** Used ChatGPT to help create the website and completed its deployment on Embarko.
+- **Deployment:** Embarko
+- **Status:** Live; built for a friend, not my own fragrance business
 
 ### 3. Cafe Split Buddy — project built for someone else
-A cafe bill-splitting project. I am documenting this as work done for another person, not as an independently owned product. The exact feature list, source ownership, and my implementation contribution will be added after I review the downloaded source and confirm the details.
+A cafe bill-splitting project.
 
 - **Live app:** https://cafe-split-buddy.embarko.app
-- **My role:** Project work for another person; detailed contribution and source permission to be confirmed.
+- **AI assistant used:** ChatGPT
+- **My contribution:** Used ChatGPT to help build the project for someone else. I am still reviewing the source and confirming the exact feature list and source-sharing permission before documenting more technical details.
+- **Deployment:** Embarko
 - **Status:** Live; documentation under review
 
-### 4. Chai Chaska — additional project
-I have also helped with a project called Chai Chaska. I am not yet listing its features or technical details because I need to review the app and confirm my exact contribution first.
+### 4. Chai Chaska — project built for someone else
+I built this project with help from Claude. I still need to review the app/source before listing its features or technical details.
+
+- **Live app:** https://chaichaska.embarko.app
+- **AI assistant used:** Claude
+- **My contribution:** AI-assisted project building; feature details and exact contribution are still being reviewed.
+- **Deployment:** Embarko
+- **Status:** Live; documentation under review
 
 ## Tools I have used
 
-- **Google Gemini** — my most-used AI assistant in these project workflows
-- **Claude** — used for AI-assisted work
-- **Claude Code / free-claude-code setup** — limited hands-on use through Command Prompt (CMD), configured with an NVIDIA API key
-- Embarko
-- GitHub
+- **Google Gemini** — used for Rayyan On Tech Hub; generated code and guided CLI commands and deployment steps.
+- **ChatGPT** — used for Hanjala Aromist and Cafe Split Buddy.
+- **Claude** — used for Chai Chaska.
+- **Claude Code / free-claude-code setup** — limited hands-on use through Command Prompt (CMD), configured with an NVIDIA API key.
+- **Embarko** — used to deploy projects.
+- **GitHub** — used to manage and present project work.
 
-I have not used Cursor, so it is not listed as one of my tools. These are tools in my workflow; this list is not a claim of professional-level proficiency in every programming language or framework.
+I have not used Cursor, so it is not listed. My experience is AI-assisted building and deployment while I continue learning programming; this is not a claim of professional-level proficiency in every programming language or framework.
 
 ## Currently learning
 
