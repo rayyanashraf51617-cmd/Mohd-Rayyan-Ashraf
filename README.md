@@ -34,6 +34,7 @@ I have also helped with a project called Chai Chaska. I am not yet listing its f
 
 ## Tools I have used
 
+- **Google Gemini** — my most-used AI assistant in these project workflows
 - ChatGPT
 - Claude Code
 - Cursor
