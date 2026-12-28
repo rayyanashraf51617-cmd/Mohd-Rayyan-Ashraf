@@ -2,7 +2,7 @@
 
 **AI-assisted web app builder | Polytechnic IT student**
 
-I am an Information Technology diploma student who enjoys turning practical ideas into live web experiences. I use AI-assisted development tools and no-code/low-code platforms to plan, build, refine, and deploy websites and small applications.
+I am an Information Technology diploma student who enjoys turning practical ideas into live web experiences. I use AI assistants and no-code/low-code platforms to plan, build, refine, and deploy websites and small applications.
 
 I am actively learning programming fundamentals, web development, and Git/GitHub. I aim to document my actual contribution to each project clearly and honestly.
 
@@ -35,13 +35,12 @@ I have also helped with a project called Chai Chaska. I am not yet listing its f
 ## Tools I have used
 
 - **Google Gemini** — my most-used AI assistant in these project workflows
-- ChatGPT
-- Claude Code
-- Cursor
+- **Claude** — used for AI-assisted work
+- **Claude Code / free-claude-code setup** — limited hands-on use through Command Prompt (CMD), configured with an NVIDIA API key
 - Embarko
 - GitHub
 
-These are tools in my workflow; they should not be interpreted as a claim of professional-level proficiency in every programming language or framework.
+I have not used Cursor, so it is not listed as one of my tools. These are tools in my workflow; this list is not a claim of professional-level proficiency in every programming language or framework.
 
 ## Currently learning
 
