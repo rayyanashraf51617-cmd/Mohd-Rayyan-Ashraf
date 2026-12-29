@@ -39,7 +39,7 @@ Open `index.html` in a modern browser. The current project is a single-page HTML
 
 ## Source / privacy notes
 
-This repository contains the current `index.html` only. Private email configuration and the older archived version are intentionally excluded. Review all external links and embedded content before reusing or redistributing the project.
+The reviewed upload bundle is prepared, but the source and screenshots have not yet been added to this GitHub folder. The bundle intentionally excludes private email configuration and the older archived version. Review all external links and embedded content before reusing or redistributing the project.
 
 ---
 Built and maintained as a personal learning project by Mohd Rayyan Ashraf.
