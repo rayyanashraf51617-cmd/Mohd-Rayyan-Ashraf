@@ -45,11 +45,11 @@ I built this project with help from Claude. I still need to review the app/sourc
 - **Status:** Live; documentation under review
 
 ### 5. Saad StudyBuddy — project built for someone else
-An AI-assisted study-related web project. Feature details are still to be reviewed, so I am keeping this description brief for now.
+A simple student task planner and study progress tracker. The dashboard displays total tasks, completed tasks, tasks still to do, and a daily progress percentage. Users can add a study task, choose a category, and filter their task list by All, To do, or Done. The page notes that tasks are saved in the browser on the current device.
 
 - **Live app:** https://saad-studybuddy.embarko.app
 - **AI assistant used:** ChatGPT (used exclusively for this project)
-- **My contribution:** Used ChatGPT to help build the project for someone else and published it on Embarko.
+- **My contribution:** Used ChatGPT throughout the project to help build it for someone else and published it on Embarko.
 - **Deployment:** Embarko
 - **Status:** Live; built for someone else
 
