@@ -44,10 +44,19 @@ I built this project with help from Claude. I still need to review the app/sourc
 - **Deployment:** Embarko
 - **Status:** Live; documentation under review
 
+### 5. Saad StudyBuddy — project built for someone else
+An AI-assisted study-related web project. Feature details are still to be reviewed, so I am keeping this description brief for now.
+
+- **Live app:** https://saad-studybuddy.embarko.app
+- **AI assistant used:** ChatGPT (used exclusively for this project)
+- **My contribution:** Used ChatGPT to help build the project for someone else and published it on Embarko.
+- **Deployment:** Embarko
+- **Status:** Live; built for someone else
+
 ## Tools I have used
 
+- **ChatGPT** — my most-used AI assistant; used for Hanjala Aromist, Cafe Split Buddy, and Saad StudyBuddy.
 - **Google Gemini** — used for Rayyan On Tech Hub; generated code and guided CLI commands and deployment steps.
-- **ChatGPT** — used for Hanjala Aromist and Cafe Split Buddy.
 - **Claude** — used for Chai Chaska.
 - **Claude Code / free-claude-code setup** — limited hands-on use through Command Prompt (CMD), configured with an NVIDIA API key.
 - **Embarko** — used to deploy projects.
