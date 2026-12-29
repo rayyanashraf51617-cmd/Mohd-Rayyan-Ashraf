@@ -1,30 +1,45 @@
 # Rayyan On Tech Hub
 
-**Type:** Personal learning project  
-**Status:** Live  
-**Live app:** https://rayyanontech.embarko.app
+**Personal project by Mohd Rayyan Ashraf**  
+Live: https://rayyanontech.embarko.app
 
-## Overview
-A student-focused learning hub designed to bring study resources and productivity features together in one place.
+A student-focused learning hub that brings study resources and productivity tools together in one responsive web page.
 
-## Features visible in the live app
-- Free mini e-books library
-- Web development and AI learning roadmap
-- 17 study modules with quizzes
-- Search and category filters for study boxes
-- Saved/bookmarked study content
-- Pomodoro timer
-- Communication Skills Lab
-- Saved notes and sharing controls
+## Features visible in the current version
 
-## My contribution
-I initiated this project and used AI-assisted tools to help build and deploy the live application. I am continuing to learn the underlying web technologies and will document the source structure and implementation details after reviewing the downloaded project files.
+- Mini e-book library with in-page reading and `.txt` download options.
+- Learning shelf / resource cards linking to books and videos.
+- Study boxes organized into categories, including AI Mastery, Core, Frontend, Backend, Tools, and BTEUP.
+- Roadmap navigation to jump to learning sections.
+- Quick MCQ checks and module completion tracking.
+- Bookmarking for study boxes.
+- Saved notes with text export.
+- Communication Skills Lab with daily practice checklist and a local scratchpad.
+- 25-minute Pomodoro timer with start and reset controls.
+- Theme / wall colour selection and animated shelf swing toggle.
+- Progress, bookmark, and streak indicators.
+- Social links and share button.
 
-## Tools used
-ChatGPT, Cursor, Claude Code, Embarko (AI-assisted workflow).
+## Technology
 
-## Screenshots
-Screenshots will be added after organizing the original project assets.
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Browser Local Storage for notes, bookmarks, completion state, quiz selections, and practice data.
 
-## Notes
-This README describes the visible product features. It does not claim independent proficiency in every technology covered by the learning roadmap.
+**Storage note:** the current source stores personal progress and notes in the browser on the same device. The inspected source did not show a cloud database or account-based sync.
+
+## How it was built
+
+This is my personal project. I used Google Gemini as the AI coding assistant. Gemini generated the code and guided me through the command-line steps and deployment process. I followed the instructions, tested the result, and deployed the live project on Embarko.
+
+## Run locally
+
+Open `index.html` in a modern browser. The current project is a single-page HTML/CSS/JavaScript app and does not require a package installation.
+
+## Source / privacy notes
+
+This repository contains the current `index.html` only. Private email configuration and the older archived version are intentionally excluded. Review all external links and embedded content before reusing or redistributing the project.
+
+---
+Built and maintained as a personal learning project by Mohd Rayyan Ashraf.
