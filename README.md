@@ -9,7 +9,7 @@ My role in these projects has included explaining the idea, working through AI-g
 ## Selected work
 
 ### 1. Rayyan On Tech Hub — personal learning project
-A student-focused learning hub with mini e-books, a web development and AI roadmap, 17 study modules with quizzes, a communication skills practice area, and productivity features.
+A student-focused learning hub with a mini e-book library (read/download), a learning shelf, a web development and AI roadmap, 17 study modules with quizzes, a communication skills lab, and productivity tools. The interface also shows a 25-minute Pomodoro timer, theme-color controls, a swing animation toggle, saved notes, sharing controls, and progress/bookmark/streak indicators.
 
 - **Live app:** https://rayyanontech.embarko.app
 - **AI assistant used:** Google Gemini
@@ -53,9 +53,18 @@ A simple student task planner and study progress tracker. The dashboard displays
 - **Deployment:** Embarko
 - **Status:** Live; built for someone else
 
+### 6. FreshKart Hypermarket — project built for someone else
+A grocery store / hypermarket website built with ChatGPT and published on Embarko. The detailed feature list is still pending a review of the live app or source files.
+
+- **Live app:** https://freshkart-hypermarket.embarko.app
+- **AI assistant used:** ChatGPT (used exclusively for this project)
+- **My contribution:** Used ChatGPT to help build the grocery-store project for someone else and published it on Embarko.
+- **Deployment:** Embarko
+- **Status:** Live; feature details under review
+
 ## Tools I have used
 
-- **ChatGPT** — my most-used AI assistant; used for Hanjala Aromist, Cafe Split Buddy, and Saad StudyBuddy.
+- **ChatGPT** — my most-used AI assistant; used for Hanjala Aromist, Cafe Split Buddy, Saad StudyBuddy, and FreshKart Hypermarket.
 - **Google Gemini** — used for Rayyan On Tech Hub; generated code and guided CLI commands and deployment steps.
 - **Claude** — used for Chai Chaska.
 - **Claude Code / free-claude-code setup** — limited hands-on use through Command Prompt (CMD), configured with an NVIDIA API key.
